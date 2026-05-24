@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume · Lakhvir Singh Sohal</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#0f0f0f;--ink2:#3a3a3a;--ink3:#787878;--paper:#f8f5f0;--cream:#ede9e2;--accent:#1a4a8a;--accent2:#c8a96e;--line:rgba(0,0,0,0.09)}
+body{background:var(--paper);color:var(--ink);font-family:'Outfit',sans-serif;font-size:15px;line-height:1.6}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.1rem 3rem;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(16px);background:rgba(248,245,240,0.92);border-bottom:1px solid var(--line)}
+.nav-name{font-family:'DM Serif Display',serif;font-size:1.05rem;text-decoration:none;color:var(--ink)}
+.nav-links{display:flex;gap:2rem}
+.nav-links a{text-decoration:none;color:var(--ink2);font-size:0.74rem;font-weight:500;letter-spacing:0.09em;text-transform:uppercase;transition:color 0.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+
+.page-header{padding:8rem 3rem 3rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem}
+.page-label{font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent2);margin-bottom:0.6rem}
+.page-title{font-family:'DM Serif Display',serif;font-size:clamp(2.5rem,5vw,4rem);margin-bottom:0.4rem}
+.page-sub{font-size:0.82rem;color:var(--ink3);font-family:'DM Mono',monospace}
+.header-btns{display:flex;gap:0.75rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:0.4rem;padding:0.7rem 1.4rem;font-size:0.74rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);color:var(--ink);transition:all 0.22s;font-family:'Outfit',sans-serif;background:transparent}
+.btn:hover{background:var(--ink);color:#fff}
+.btn-accent{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-accent:hover{background:#0f2d5a;border-color:#0f2d5a}
+
+.resume-wrap{max-width:860px;margin:3.5rem auto;padding:0 3rem 5rem}
+.pdf-note{text-align:center;font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink3);margin-bottom:1.5rem}
+.pdf-note a{color:var(--accent);text-decoration:none}
+
+.resume-doc{background:#fff;border:1px solid var(--line);box-shadow:0 2px 24px rgba(0,0,0,0.05)}
+
+.r-top{padding:2.5rem 3rem 2rem;border-bottom:2px solid var(--ink)}
+.r-name{font-family:'DM Serif Display',serif;font-size:2.5rem;margin-bottom:0.5rem}
+.r-contact{font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink3);display:flex;flex-wrap:wrap;gap:0.4rem 1.25rem}
+.r-contact a{color:var(--accent);text-decoration:none}
+
+.r-section{padding:1.5rem 3rem;border-bottom:1px solid var(--line)}
+.r-section:last-child{border-bottom:none}
+.r-sec-label{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink3);margin-bottom:1.25rem;padding-bottom:0.4rem;border-bottom:1px solid var(--line)}
+
+.r-item{margin-bottom:1.5rem}
+.r-item:last-child{margin-bottom:0}
+.r-row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:0.1rem}
+.r-org{font-weight:600;font-size:0.92rem}
+.r-loc{font-size:0.78rem;color:var(--ink3);font-style:italic}
+.r-date{font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--ink3);white-space:nowrap}
+.r-role{font-size:0.78rem;color:var(--accent);margin-bottom:0.5rem;font-weight:500}
+.r-item ul{list-style:none}
+.r-item ul li{font-size:0.78rem;color:var(--ink2);line-height:1.75;padding-left:1rem;position:relative;margin-bottom:0.18rem}
+.r-item ul li::before{content:'·';position:absolute;left:0;color:var(--accent2);font-weight:700;font-size:1.1rem;line-height:1.4}
+
+.r-skills-row{display:grid;grid-template-columns:150px 1fr;gap:0.4rem 1.5rem;font-size:0.78rem;margin-bottom:0.5rem;align-items:start}
+.r-skills-row .lbl{font-weight:600;color:var(--ink2);font-size:0.74rem}
+.r-skills-row .vals{color:var(--ink3);font-family:'DM Mono',monospace;font-size:0.7rem}
+
+footer{padding:2.25rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;border-top:1px solid var(--line)}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+.footer-links a{font-size:0.72rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;text-decoration:none;color:var(--ink3);transition:color 0.2s}
+.footer-links a:hover{color:var(--accent)}
+.footer-copy{font-family:'DM Mono',monospace;font-size:0.65rem;color:var(--ink3)}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="index.html">Lakhvir Singh Sohal</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html" class="active">Resume</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div>
+    <div class="page-label">CV</div>
+    <div class="page-title">Resume</div>
+    <div class="page-sub">Updated May 2026 &nbsp;&middot;&nbsp; Open to full-time roles</div>
+  </div>
+  <div class="header-btns">
+    <a class="btn btn-accent" href="Lakhvir_Sohal_Resume.pdf" download>Download PDF</a>
+    <a class="btn" href="mailto:lakhvir@umich.edu">Get in touch</a>
+  </div>
+</div>
+
+<div class="resume-wrap">
+  <div class="pdf-note">Web version &nbsp;&middot;&nbsp; <a href="Lakhvir_Sohal_Resume.pdf" download>Download PDF</a></div>
+
+  <div class="resume-doc">
+
+    <div class="r-top">
+      <div class="r-name">Lakhvir Singh Sohal</div>
+      <div class="r-contact">
+        <span><a href="mailto:lakhvir@umich.edu">lakhvir@umich.edu</a></span>
+        <span>+1 (734) 510-0667</span>
+        <span>Ann Arbor, MI &nbsp;&middot;&nbsp; Open to relocation</span>
+        <span><a href="https://www.linkedin.com/in/lakhvir-singh-sohal/" target="_blank">LinkedIn</a></span>
+      </div>
+    </div>
+
+    <div class="r-section">
+      <div class="r-sec-label">Education</div>
+
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">University of Michigan &nbsp;&middot;&nbsp; Ross School of Business</div>
+          <div class="r-date">Jun 2025 &ndash; May 2026</div>
+        </div>
+        <div class="r-role">Master of Business Analytics (MBAn)</div>
+        <ul>
+          <li>Merit Scholar &middot; Full Tuition Waiver &middot; Class President, MBAn 2026</li>
+          <li>Study Abroad: Norwegian School of Economics (NHH) &middot; AI for Business Communication</li>
+          <li>Core: Quantitative Instruction &amp; Mentorship &middot; Dashboard Visualization &middot; Causal Inference &middot; Prescriptive Analytics</li>
+        </ul>
+      </div>
+
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">University of Michigan &nbsp;&middot;&nbsp; College of LSA</div>
+          <div class="r-date">Aug 2021 &ndash; May 2025</div>
+        </div>
+        <div class="r-role">Bachelor of Science in Statistics</div>
+        <ul>
+          <li>Minors: Data Science &middot; Quantitative Methods in the Social Sciences (QMSS)</li>
+          <li>Core: AI Product Management &middot; Predictive &amp; Geospatial Analytics &middot; Statistical Modeling</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="r-section">
+      <div class="r-sec-label">Work Experience</div>
+
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">Baysten</div>
+          <div class="r-loc">Munich, Germany</div>
+          <div class="r-date">Jan 2026 &ndash; Apr 2026</div>
+        </div>
+        <div class="r-role">AI Student Consultant</div>
+        <ul>
+          <li>Diagnosed 13% profile completion rate driven by 32-minute manual onboarding; conducted funnel analysis in Python and SQL to identify work history entry as the primary drop-off point</li>
+          <li>Built NLP-based resume parsing pipeline using Claude API, achieving 95.3% field accuracy across 134 real resumes and cutting onboarding time from 30 to 2 minutes, increasing profile completion by 40%</li>
+        </ul>
+      </div>
+
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">University of Michigan QMSS Department</div>
+          <div class="r-loc">Ann Arbor, MI</div>
+          <div class="r-date">Aug 2025 &ndash; Apr 2026</div>
+        </div>
+        <div class="r-role">Graduate Student Instructor (GSI) &middot; QMSS 201</div>
+        <ul>
+          <li>Architected lab curriculum from scratch supporting growth of UMich's quantitative methods minor (6th largest on campus), designing exercises translating statistical concepts into applied social science workflows</li>
+          <li>Instructed 80+ undergraduates across two cohorts in Python, R, and Excel &middot; 12% improvement in exam performance &middot; 4.8/5.0 evaluation rating</li>
+        </ul>
+      </div>
+
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">Vectra AI</div>
+          <div class="r-loc">San Jose, CA</div>
+          <div class="r-date">Jun 2024 &ndash; Aug 2024</div>
+        </div>
+        <div class="r-role">AI Product Management Data Analyst Intern</div>
+        <ul>
+          <li>Analyzed regional pricing performance across EMEA and LATAM, building Power BI dashboards and Salesforce reports to surface an 8% revenue uplift opportunity across 1,000+ observations</li>
+          <li>Drove 25% product adoption increase across targeted SKUs through data-driven tier and region prioritization</li>
+        </ul>
+      </div>
+
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">Vectra AI</div>
+          <div class="r-loc">San Jose, CA</div>
+          <div class="r-date">Jun 2023 &ndash; Aug 2023</div>
+        </div>
+        <div class="r-role">AI Product Management Data Analyst Intern</div>
+        <ul>
+          <li>Aggregated product usage, CRM, and behavioral data across Kibana, Pendo, and Salesforce into a unified modeling dataset surfacing churn signals across Vectra's global enterprise client base (Forbes AI 50)</li>
+          <li>Built predictive churn model using logistic regression and ensemble methods, enabling PM and CRM teams to reduce churn by 20%</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="r-section">
+      <div class="r-sec-label">Selected Projects</div>
+
+      <div class="r-item">
+        <div class="r-row"><div class="r-org">Baysten Onboarding Optimization</div><div class="r-date">Team · 2026</div></div>
+        <ul><li>LLM resume parser using Claude API · 95.3% accuracy across 134 resumes · 32 min to under 2 min onboarding · 13% baseline completion addressed</li></ul>
+      </div>
+      <div class="r-item">
+        <div class="r-row"><div class="r-org">Citi Bike Demand Analytics</div><div class="r-date">Team · 2025</div></div>
+        <ul><li>Identified predictable 7-9 AM and 5-7 PM subscriber demand peaks · Built Power BI ops dashboard enabling shift from reactive to predictive bike pre-positioning</li></ul>
+      </div>
+      <div class="r-item">
+        <div class="r-row"><div class="r-org">Cancer Clinical Trial Patient Selection</div><div class="r-date">Solo · 2025</div></div>
+        <ul><li>PCA (30 to 11 components) + tuned DBSCAN · 77.8% precision vs 40.5% K-means baseline · 9 true positives identified for Michigan Medicine</li></ul>
+      </div>
+      <div class="r-item">
+        <div class="r-row"><div class="r-org">HR Involuntary Separation Analysis</div><div class="r-date">Solo · 2025</div></div>
+        <ul><li>Analyzed 62K employees and 7,394 firings via Power BI decomposition tree · Identified VP with 3.69x tenure lift and 3.28x ethnicity lift · Scored 11/10</li></ul>
+      </div>
+      <div class="r-item">
+        <div class="r-row"><div class="r-org">Efes Beer Distribution Optimization</div><div class="r-date">Team · 2025</div></div>
+        <ul><li>LP and mixed-integer programming · $2.36M savings (16.7%) · Optimal brewery expansion plan at $23.56M total annual cost across 3 new sites</li></ul>
+      </div>
+      <div class="r-item">
+        <div class="r-row"><div class="r-org">NFL Fantasy Football CV Analysis</div><div class="r-date">Team · 2024</div></div>
+        <ul><li>14,283 player seasons (2000-2023) · Monte Carlo, Bootstrap, Jackknife, Bayesian (brms/Stan) · P &lt; 2e-16 across all position pairs</li></ul>
+      </div>
+    </div>
+
+    <div class="r-section">
+      <div class="r-sec-label">Leadership</div>
+      <div class="r-item">
+        <div class="r-row">
+          <div class="r-org">MBAn Class President &nbsp;&middot;&nbsp; University of Michigan Ross</div>
+          <div class="r-date">Jun 2025 &ndash; Present</div>
+        </div>
+        <ul>
+          <li>Elected Class President leading a 7-member board across a cohort of 50+ domestic and international students</li>
+          <li>Spearheaded 10+ events per semester · 70%+ cohort participation · Primary liaison between students and faculty</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="r-section">
+      <div class="r-sec-label">Additional Information</div>
+      <div class="r-skills-row"><span class="lbl">Technical Skills</span><span class="vals">Python · R · SQL · Alteryx · Tableau · Power BI · Excel · Salesforce · Pendo.io · Kibana · Excel Solver</span></div>
+      <div class="r-skills-row"><span class="lbl">Languages</span><span class="vals">Fluent: English, Hindi, Swahili &nbsp;&middot;&nbsp; Intermediate: Gujarati, Punjabi &nbsp;&middot;&nbsp; Basic: French</span></div>
+      <div class="r-skills-row"><span class="lbl">Activities</span><span class="vals">African Student Association &nbsp;&middot;&nbsp; Secretary, The Side Door Ann Arbor &nbsp;&middot;&nbsp; Phi Sigma Pi Honors Fraternity</span></div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="mailto:lakhvir@umich.edu">lakhvir@umich.edu</a>
+    <a href="https://www.linkedin.com/in/lakhvir-singh-sohal/" target="_blank">LinkedIn</a>
+  </div>
+  <div class="footer-copy">2026 · Lakhvir Singh Sohal</div>
+</footer>
+
+</body>
+</html>
